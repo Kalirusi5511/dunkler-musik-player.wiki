@@ -1,1 +1,1 @@
-Hier könnt ihr Bugs melden: Klicke Hier:
+Hier könnt ihr Bugs melden.
